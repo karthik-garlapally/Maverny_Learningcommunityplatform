@@ -4,16 +4,16 @@
 	"builds": [
 		{
 			"src": "package.json",
-			"use": "@vercel/static-build@1.0.0",
+			"use": "@vercel/static-build",
 			"config": { "distDir": "dist" }
 		},
 		{
 			"src": "supabase/functions/server/**/*.ts",
-			"use": "@vercel/node@2.0.0"
+			"use": "@vercel/node"
 		},
 		{
 			"src": "supabase/functions/server/**/*.tsx",
-			"use": "@vercel/node@2.0.0"
+			"use": "@vercel/node"
 		}
 	],
 
