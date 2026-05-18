@@ -1,26 +1,13 @@
 {
-	"version": 2,
-
-	"builds": [
-		{
-			"src": "package.json",
-			"use": "@vercel/static-build",
-			"config": { "distDir": "dist" }
-		},
-		{
-			"src": "supabase/functions/server/**/*.ts",
-			"use": "@vercel/node"
-		},
-		{
-			"src": "supabase/functions/server/**/*.tsx",
-			"use": "@vercel/node"
-		}
-	],
-
-
-	"routes": [
-		{ "src": "/api/(.*)", "dest": "/supabase/functions/server/$1" },
-		{ "src": "/(.*)", "dest": "/dist/$1" }
-	],
-	"cleanUrls": true
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/supabase/functions/server/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
 }
