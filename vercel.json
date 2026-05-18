@@ -17,18 +17,7 @@
 		}
 	],
 
-	"functions": {
-		"supabase/functions/server/**/*.ts": {
-			"runtime": "@vercel/node@2.0.0",
-			"memory": 256,
-			"maxDuration": 10
-		},
-		"supabase/functions/server/**/*.tsx": {
-			"runtime": "@vercel/node@2.0.0",
-			"memory": 256,
-			"maxDuration": 10
-		}
-	},
+
 	"routes": [
 		{ "src": "/api/(.*)", "dest": "/supabase/functions/server/$1" },
 		{ "src": "/(.*)", "dest": "/dist/$1" }
