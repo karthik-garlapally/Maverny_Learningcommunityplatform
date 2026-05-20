@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router";
+import { createHashRouter } from "react-router";
 import Home from "./pages/Home";
 import Explore from "./pages/Explore";
 import Guilds from "./pages/Guilds";
@@ -9,7 +9,7 @@ import TribeDetail from "./pages/TribeDetail";
 import StudyRoom from "./pages/StudyRoom";
 import Profile from "./pages/Profile";
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
   {
     path: "/",
     Component: Home,
